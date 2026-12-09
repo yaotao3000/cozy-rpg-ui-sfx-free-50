@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-audio-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cozy & RPG UI SFX · Soundboard</title>
+  <link rel="stylesheet" href="soundboard.css">
+  <script defer src="soundbank.js"></script>
+  <script defer src="soundboard.js"></script>
+</head>
+<body>
+  <main class="board">
+    <header>
+      <p class="brand">Small Hours Audio</p>
+      <h1>Cozy &amp; RPG UI SFX</h1>
+      <p class="facts" id="edition">Loading the soundbank…</p>
+    </header>
+    <div class="console">
+      <nav class="banks" aria-label="Sound categories" id="banks"></nav>
+      <section class="room" aria-label="Audition sounds">
+        <div class="selected">
+          <div class="track-row">
+            <div><p class="cue" id="category">Audition</p><h2 id="track">Choose a sound</h2></div>
+            <button type="button" class="transport" id="play" disabled>Play</button>
+          </div>
+          <canvas id="wave" width="880" height="142" role="img" aria-label="Waveform of the selected sound"></canvas>
+          <p class="readout" id="meta" aria-live="polite">Select a sound below to listen.</p>
+          <label class="volume" for="level">Volume <input id="level" type="range" min="0" max="1" value="0.36" step="0.01"><output id="volume-readout" for="level">36%</output></label>
+        </div>
+        <div class="library">
+          <label for="filter">Find a sound</label>
+          <input id="filter" type="search" placeholder="Try harp, coin or paper">
+          <p id="results" role="status"></p>
+          <ul id="tracks"></ul>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <a href="https://small-hours-assets.vercel.app/cozy-rpg-ui-sfx">Pack details &amp; free ZIP</a>
+      <a href="https://yaotao3000.itch.io/rpg-status-effect-icons">Complete 250 sounds on itch.io · $3.90</a>
+    </footer>
+  </main>
+</body>
+</html>
