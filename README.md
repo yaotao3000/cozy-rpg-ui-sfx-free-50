@@ -19,6 +19,7 @@ See [the import guide](IMPORT.md) for more detail. Load the clips once where pos
 
 | Pack | What it adds | Price |
 | --- | --- | --- |
+| [Complete Pro Suite](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) | 5,600+ files across all four packs. [Free 4-in-1 RPG Starter Pack](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) includes one free ZIP. | $9.90 (save 40%) |
 | [Cozy & RPG UI SFX](https://yaotao3000.itch.io/rpg-status-effect-icons) | 250 sounds, 25 per category, plus the Godot demo | $3.90 |
 | [Complete RPG Game UI Kit](https://yaotao3000.itch.io/crafting-recipe-ui-icons) | Six UI themes with PNG, SVG and native Godot resources | $3.90 |
 | [500 Vector RPG Icons](https://yaotao3000.itch.io/inventory-filter-icons) | 500 icon designs with editable SVGs and three palettes | $4.90 |
